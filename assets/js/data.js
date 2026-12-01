@@ -43,6 +43,26 @@ window.ABOUT = {
 // url を入れると、その行全体がリンクになります
 window.NEWS = [
   {
+    date: "2026-12",
+    text: "My paper “[How Vector, Matrix, and Tensor Representations Shape Reconstruction Error](https://arxiv.org/abs/2607.24009)” has been submitted to IEEE Signal Processing Letters!",
+    url: "",
+  },
+  {
+    date: "2026-11",
+    text: "My paper “[Bootstrap p-values without Monte Carlo error for light-tailed data via tilted tensor trains](https://arxiv.org/abs/2611.39693)” has been submitted to ESANN 2027!",
+    url: "",
+  },
+  {
+    date: "2026-11",
+    text: "Our paper “[PERSTAT: Training-Free Statistical Denoising for Vehicle Cameras with the Smallest Worst-Case Gap across Noise Types](https://arxiv.org/abs/2611.35713)” has been submitted to CVPR 2027!",
+    url: "",
+  },
+  {
+    date: "2026-11",
+    text: "“[Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents](https://openreview.net/forum?id=sNpLzYv2UY)” has been submitted to the AAAI-27 Workshop on Social Simulation with LLMs (Social Sim'27)!",
+    url: "",
+  },
+  {
     date: "2026-11",
     text: "My technical note “[Error Bounds and Consistency for Periodicity-Aware Convex Estimation of Tensor Time Series with Mode-Wise Time-Varying Subspaces](https://zenodo.org/records/23935673)” is now available on Zenodo!",
     url: "",
@@ -64,7 +84,7 @@ window.NEWS = [
   },
   {
     date: "2026-10",
-    text: "My paper “[Leakage and Multiway Interaction Loss: What Matricization and Single-Mode Truncation Discard from Multiway Signals](https://arxiv.org/abs/2607.24009)” is now on arXiv!",
+    text: "My paper “[How Vector, Matrix, and Tensor Representations Shape Reconstruction Error](https://arxiv.org/abs/2607.24009)” is now on arXiv!",
     url: "",
   },
   {
@@ -186,6 +206,34 @@ window.PUBLICATIONS = [
   },
 
   /* --- Preprints --- */
+  // status を入れると "(Submitted to ...)" のように表示します
+  {
+    id: "arxiv-2611-39693",
+    category: "preprint",
+    title: "Bootstrap p-values without Monte Carlo error for light-tailed data via tilted tensor trains",
+    authors: ["Hasegawa, H."],
+    venue: "arXiv preprint arXiv:2611.39693",
+    date: "2026-11-29",
+    status: "Submitted to ESANN 2027",
+    abstract: [
+      "Machine learning and genomics select features with bootstrap and permutation tests, so multiple-testing thresholds fall to 10^-7 and below. Plain Monte Carlo needs billions of resamples per test. We propose a method for the ideal bootstrap p-value P*(T* ≥ t_obs) without Monte Carlo error. For smooth statistics of weighted sums, we compress the sums' tilted characteristic function into a tensor train, then invert and integrate it. At n = 1000, Gaussian-data p-values down to 10^-10 took 0.6-3.5 s, consistent with 0.1%-accurate references. For real-data correlation tests, plain Monte Carlo would need up to 7 days for 1% relative error, whereas ours took at most 5.0 s.",
+    ],
+    links: { arxiv: "https://arxiv.org/abs/2611.39693" },
+  },
+  {
+    id: "arxiv-2611-35713",
+    category: "preprint",
+    title: "PERSTAT: Training-Free Statistical Denoising for Vehicle Cameras with the Smallest Worst-Case Gap across Noise Types",
+    authors: ["Hasegawa, H.", "Katanox, H."],
+    venue: "arXiv preprint arXiv:2611.35713",
+    date: "2026-11-26",
+    status: "Submitted to CVPR 2027",
+    abstract: [
+      "Deep denoisers achieve high accuracy under the noise they were trained on. However, on a vehicle camera, the noise changes in type and level during a drive. These denoisers can degrade outside their training noise, so covering more conditions requires more data or retraining. We propose PERSTAT, a training-free statistical optimization method that achieves stable, competitive accuracy across noise conditions rather than the best accuracy under one condition. PERSTAT stacks the latest frames into a tensor and measures the noise of the current frame against the past reference, the noise-free frames just before it. It then repairs impulse-corrupted color channels from the intact channels of each pixel, shrinks in closed form the noise along the least-variance color direction of the past frames, and applies total variation bounded by the measured noise.",
+      "Across 15 noise conditions on Boreas, PERSTAT achieves the smallest worst-case PSNR gap to the best method (8.18 dB), whereas the other 16 methods have gaps of at least 10.54 dB. Experiments on KITTI show that, in front of frozen driving and detection models, PERSTAT preserves the most decisions and detections averaged over Gaussian and impulse noise. Under Gaussian noise alone, however, it detects fewer objects than most learned methods.",
+    ],
+    links: { arxiv: "https://arxiv.org/abs/2611.35713" },
+  },
   {
     id: "zenodo-23935673",
     category: "preprint",
@@ -224,14 +272,15 @@ window.PUBLICATIONS = [
   {
     id: "arxiv-2607-24009",
     category: "preprint",
-    title: "Leakage and Multiway Interaction Loss: What Matricization and Single-Mode Truncation Discard from Multiway Signals",
+    title: "How Vector, Matrix, and Tensor Representations Shape Reconstruction Error",
     authors: ["Hasegawa, H."],
     venue: "arXiv preprint arXiv:2607.24009",
     date: "2026-07-27",
-    // arXiv v2（2026-10-23）のアブストラクト
+    status: "Submitted to IEEE Signal Processing Letters",
+    // arXiv v3（2026-11-27）のアブストラクト
     abstract: [
-      "Tensor methods are said to preserve structure that matrix methods destroy, but what is lost, and why, is unclear. Relative to a multilinear reference, we split the squared error of any reconstruction exactly into coefficient distortion, multiway interaction loss, directional loss, and out-of-model leakage. Directional loss removes components in several modes; interaction loss removes a direction in one mode while its partners in other modes remain. Optimal truncation of a matrix or of an orthogonally decomposable tensor incurs only directional loss, whereas for generic tensors of order three or more with balanced ranks, optimally truncating one unfolding below its rank incurs only interaction loss. Matricization is the extreme case: when the other modes have low rank, it must under-resolve the processed mode at budgets at which multilinear truncation is lossless, and under noise it adds leakage scaling with the product of the unprocessed dimensions.",
-      "For sources with orthonormal signatures in all modes but one, interaction loss is the energy-weighted signature distortion of the surviving sources; without noise, a distortion below a threshold keeps the periodogram estimate within its main lobe and bounds its bias. To first order, multidimensional rotational-invariance estimation sees only in-model noise and single-mode leakage, so the leakage energy removed by tensor-based subspace estimation does not predict its gain. A calibrated resolution makes the split usable under noise. On a measured hyperspectral image with nearly full-rank spatial modes, spectral principal component analysis was as storage-efficient as multilinear truncation.",
+      "Multidimensional signals, compressed as vectors, matrices, or tensors by low-rank approximation, are judged by the reconstruction error, a single value that cannot reveal what was lost. We ask how the representation shapes this error. Magnitude: the representation sets the allowed approximations and hence the least achievable error, not the error of a given reconstruction; tighter nested constraints add exactly new loss. Composition: at equal magnitude, even for one reconstruction, the error composition can differ with the representation; a truncated unfolding loses only directions as a matrix but only interaction as a tensor.",
+      "Both follow from one orthogonal decomposition of the squared error, generalized to any order, into coefficient distortion, interaction loss, directional loss, and out-of-model leakage. On microphone-array data, compressions of comparable error differed in composition and in the tasks they harmed, and the composition predicted direction-finding damage far better than the error magnitude, though not on three other datasets.",
     ],
     links: { arxiv: "https://arxiv.org/abs/2607.24009" },
   },

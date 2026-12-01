@@ -209,8 +209,9 @@
   const pubUrl = (p) => `publication.html?id=${encodeURIComponent(p.id)}`;
   const talkUrl = (t) => `talk.html?id=${encodeURIComponent(t.id)}`;
   const courseUrl = (c) => `course.html?id=${encodeURIComponent(c.id)}`;
+  const statusNote = (p) => (p.status ? ` <span class="muted">(${esc(p.status)})</span>` : "");
   const publishedIn = (p) =>
-    `${p.category === "preprint" ? "" : "Published in "}<i>${esc(p.venue)}</i>, ${year(p.date)}${inJapanese(p)}`;
+    `${p.category === "preprint" ? "" : "Published in "}<i>${esc(p.venue)}</i>, ${year(p.date)}${inJapanese(p)}${statusNote(p)}`;
   const talkMeta = (t) => `${esc(t.type)} at <i>${esc(t.venue)}</i>${t.location ? `, ${esc(t.location)}` : ""}`;
   const originalTitle = (item) =>
     item.titleJa ? `<p class="small muted">Original title (Japanese): ${esc(item.titleJa)}</p>` : "";
@@ -375,7 +376,7 @@
         return items.length
           ? `<h2>${esc(c.title)}</h2>${list(
               items.map(
-                (p) => `<li>${authors(p.authors).replace(/(\.(<\/strong>)?)?$/, (m) => m || ".")} <a href="${pubUrl(p)}">${esc(p.title)}</a>${endStop(p.title)} <i>${esc(p.venue)}</i>, ${year(p.date)}.${inJapanese(p)}</li>`
+                (p) => `<li>${authors(p.authors).replace(/(\.(<\/strong>)?)?$/, (m) => m || ".")} <a href="${pubUrl(p)}">${esc(p.title)}</a>${endStop(p.title)} <i>${esc(p.venue)}</i>, ${year(p.date)}.${inJapanese(p)}${statusNote(p)}</li>`
               )
             )}`
           : "";
