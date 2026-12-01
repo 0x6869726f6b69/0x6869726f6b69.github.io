@@ -63,7 +63,7 @@
       .map(([k, label]) => `<a href="${esc(links[k])}"${ext(links[k])}>${label}</a>`);
     return items.length ? `<p class="small links">${items.join("")}</p>` : "";
   };
-  const PUB_LINKS = { doi: "DOI", arxiv: "arXiv", paper: "Download Paper", slides: "Download Slides", code: "Code", url: "Link" };
+  const PUB_LINKS = { doi: "DOI", arxiv: "arXiv", openreview: "OpenReview", paper: "Download Paper", slides: "Download Slides", code: "Code", url: "Link" };
   const TALK_LINKS = { paper: "Paper", url: "Link", slides: "Slides", video: "Video" };
 
   const svg = (body, attrs = 'fill="currentColor"') => `<svg class="icon" viewBox="0 0 24 24" ${attrs} aria-hidden="true">${body}</svg>`;

@@ -49,6 +49,11 @@ window.NEWS = [
   },
   {
     date: "2026-11",
+    text: "Our co-authored paper “[Shared Performance Evaluations Over Time in Live Concerts: Professional and Amateur String Quartet](publication.html?id=icmpc-wscom-2027)” has been submitted to ICMPC-WSCOM 2027!",
+    url: "",
+  },
+  {
+    date: "2026-11",
     text: "My paper “[Bootstrap p-values without Monte Carlo error for light-tailed data via tilted tensor trains](https://arxiv.org/abs/2611.39693)” has been submitted to ESANN 2027!",
     url: "",
   },
@@ -59,7 +64,7 @@ window.NEWS = [
   },
   {
     date: "2026-11",
-    text: "“[Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents](https://openreview.net/forum?id=sNpLzYv2UY)” has been submitted to the AAAI-27 Workshop on Social Simulation with LLMs (Social Sim'27)!",
+    text: "Our paper “[Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents](https://openreview.net/forum?id=sNpLzYv2UY)” has been submitted to the AAAI-27 Workshop on Social Simulation with LLMs (Social Sim'27)!",
     url: "",
   },
   {
@@ -207,6 +212,28 @@ window.PUBLICATIONS = [
 
   /* --- Preprints --- */
   // status を入れると "(Submitted to ...)" のように表示します
+  {
+    id: "socialsim-2027",
+    category: "preprint",
+    title: "Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents",
+    authors: ["Kiyota, A.", "Hasegawa, H.", "Okada, Y.", "Takahashi, H."],
+    venue: "OpenReview",
+    date: "2026-11",
+    status: "Submitted to the AAAI-27 Workshop on Social Simulation with LLMs (Social Sim'27)",
+    abstract: [],
+    links: { openreview: "https://openreview.net/forum?id=sNpLzYv2UY" },
+  },
+  {
+    id: "icmpc-wscom-2027",
+    category: "preprint",
+    title: "Shared Performance Evaluations Over Time in Live Concerts: Professional and Amateur String Quartet",
+    authors: ["Honda, K.", "Komazaki, K.", "Nishizono, R.", "Shiramatsu, T.", "Hattori, Y.", "Hasegawa, H.", "Kondo, K.", "Kunimatsu, J.", "Sato, T.", "Saijo, N."],
+    venue: "Manuscript",
+    date: "2026-11",
+    status: "Submitted to ICMPC-WSCOM 2027",
+    abstract: [],
+    links: {},
+  },
   {
     id: "arxiv-2611-39693",
     category: "preprint",
