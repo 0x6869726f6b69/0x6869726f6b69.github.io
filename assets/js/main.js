@@ -7,7 +7,9 @@
 
   const SITE = window.SITE || {};
   const ABOUT = window.ABOUT || {};
-  const byDateDesc = (list) => [...(list || [])].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  // sortDate (optional) orders an item whose shown date is only a month, e.g. a multi-day meeting.
+  const byDateDesc = (list) =>
+    [...(list || [])].sort((a, b) => String(b.sortDate || b.date).localeCompare(String(a.sortDate || a.date)));
   const NEWS = byDateDesc(window.NEWS);
   const CATEGORIES = window.PUBLICATION_CATEGORIES || [];
   const TALKS = byDateDesc(window.TALKS);
@@ -228,10 +230,12 @@
   const talkUrl = (t) => `talk.html?id=${encodeURIComponent(t.id)}`;
   const courseUrl = (c) => `course.html?id=${encodeURIComponent(c.id)}`;
   const statusNote = (p) => (p.status ? ` <span class="muted">(${esc(p.status)})</span>` : "");
-  const VENUE_PREFIX = { preprint: "", abstract: "Presented at " };
   const publishedIn = (p) =>
-    `${p.category in VENUE_PREFIX ? VENUE_PREFIX[p.category] : "Published in "}<i>${esc(p.venue)}</i>, ${year(p.date)}${inJapanese(p)}${statusNote(p)}`;
-  const talkMeta = (t) => `${esc(t.type)} at <i>${esc(t.venue)}</i>${t.location ? `, ${esc(t.location)}` : ""}`;
+    `${p.category === "preprint" ? "" : "Published in "}<i>${esc(p.venue)}</i>, ${year(p.date)}${inJapanese(p)}${statusNote(p)}`;
+  const talkMeta = (t) =>
+    `${esc(t.type)} at <i>${esc(t.venue)}</i>${t.location ? `, ${esc(t.location)}` : ""}${
+      t.note ? ` <span class="muted">(${esc(t.note)})</span>` : ""
+    }`;
   const originalTitle = (item) =>
     item.titleJa ? `<p class="small muted">Original title (Japanese): ${esc(item.titleJa)}</p>` : "";
   const courseMeta = (c) => `${esc(c.type)}, <i>${esc(c.institution)}</i>, ${esc(c.term)}`;

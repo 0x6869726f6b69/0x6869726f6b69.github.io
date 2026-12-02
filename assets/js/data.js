@@ -68,8 +68,8 @@ window.NEWS = [
   },
   {
     date: "2026-11",
-    text: "Our collaborative work “[Within-concert reproducibility of respiratory dynamics in a professional string quartet](publication.html?id=sfn-2026)” was presented at Neuroscience 2026, the annual meeting of the Society for Neuroscience (SfN)!",
-    textJa: "共同研究「[Within-concert reproducibility of respiratory dynamics in a professional string quartet](publication.html?id=sfn-2026)」を、Society for Neuroscience（SfN）の年次大会 Neuroscience 2026 で発表しました！",
+    text: "Our collaborative work “[Within-concert reproducibility of respiratory dynamics in a professional string quartet](talk.html?id=sfn-2026)” was presented at Neuroscience 2026, the annual meeting of the Society for Neuroscience (SfN)!",
+    textJa: "共同研究「[Within-concert reproducibility of respiratory dynamics in a professional string quartet](talk.html?id=sfn-2026)」を、Society for Neuroscience（SfN）の年次大会 Neuroscience 2026 で発表しました！",
     url: "",
   },
   {
@@ -152,7 +152,6 @@ window.NEWS = [
 window.PUBLICATION_CATEGORIES = [
   { key: "journal", title: "Journal Articles" },
   { key: "conference", title: "Conference Papers" },
-  { key: "abstract", title: "Conference Abstracts" },
   { key: "preprint", title: "Preprints" },
 ];
 
@@ -244,19 +243,6 @@ window.PUBLICATIONS = [
     venue: "Proceedings of the 11th Domestic Conference of Society for Serviceology",
     date: "2023-03",
     refereed: true,
-    abstract: [],
-    links: {},
-  },
-
-  /* --- Conference Abstracts --- */
-  {
-    id: "sfn-2026",
-    category: "abstract",
-    title: "Within-concert reproducibility of respiratory dynamics in a professional string quartet",
-    authors: ["Hattori, Y.", "Nishizono, R.", "Honda, K.", "Komazaki, K.", "Sato, G.", "Miwa, H.", "Nakayama, T.", "Hasegawa, H.", "Fujii, S.", "Shiramatsu, T. I.", "Kondo, K.", "Saijo, N.", "Kunimatsu, J."],
-    venue: "Neuroscience 2026, Society for Neuroscience (SfN) Annual Meeting, Washington, D.C., USA",
-    date: "2026-11",
-    status: "Presenter: Y. Hattori",
     abstract: [],
     links: {},
   },
@@ -420,6 +406,18 @@ window.PUBLICATIONS = [
 // type: "Oral presentation" / "Poster presentation" / "Talk" など。award を入れると 🏆 付きで受賞として表示
 // （Publications の各論文にも award: "Best Paper Award" のように書けば同じく表示されます）
 window.TALKS = [
+  {
+    id: "sfn-2026",
+    title: "Within-concert reproducibility of respiratory dynamics in a professional string quartet",
+    type: "Presentation",
+    authors: ["Hattori, Y.", "Nishizono, R.", "Honda, K.", "Komazaki, K.", "Sato, G.", "Miwa, H.", "Nakayama, T.", "Hasegawa, H.", "Fujii, S.", "Shiramatsu, T. I.", "Kondo, K.", "Saijo, N.", "Kunimatsu, J."],
+    venue: "Neuroscience 2026, Society for Neuroscience (SfN) Annual Meeting",
+    location: "Washington, D.C., USA",
+    date: "2026-11",
+    sortDate: "2026-11-14",   // 会期 11月14〜18日（発表日は未確認なので表示は月まで）
+    note: "Presenter: Y. Hattori",
+    links: {},
+  },
   {
     id: "samit-2026",
     title: "Periodic Tensor Subspace Analysis for Quantifying Beat-to-Beat Structural Changes",
