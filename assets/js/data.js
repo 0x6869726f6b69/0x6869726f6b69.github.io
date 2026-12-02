@@ -68,6 +68,12 @@ window.NEWS = [
   },
   {
     date: "2026-11",
+    text: "Our collaborative work “[Within-concert reproducibility of respiratory dynamics in a professional string quartet](publication.html?id=sfn-2026)” was presented at Neuroscience 2026, the annual meeting of the Society for Neuroscience (SfN)!",
+    textJa: "共同研究「[Within-concert reproducibility of respiratory dynamics in a professional string quartet](publication.html?id=sfn-2026)」を、Society for Neuroscience（SfN）の年次大会 Neuroscience 2026 で発表しました！",
+    url: "",
+  },
+  {
+    date: "2026-11",
     text: "Our co-authored paper “[Shared Performance Evaluations Over Time in Live Concerts: Professional and Amateur String Quartet](publication.html?id=icmpc-wscom-2027)” has been submitted to ICMPC-WSCOM 2027!",
     textJa: "共著論文「[Shared Performance Evaluations Over Time in Live Concerts: Professional and Amateur String Quartet](publication.html?id=icmpc-wscom-2027)」を ICMPC-WSCOM 2027 に投稿しました！",
     url: "",
@@ -146,6 +152,7 @@ window.NEWS = [
 window.PUBLICATION_CATEGORIES = [
   { key: "journal", title: "Journal Articles" },
   { key: "conference", title: "Conference Papers" },
+  { key: "abstract", title: "Conference Abstracts" },
   { key: "preprint", title: "Preprints" },
 ];
 
@@ -237,6 +244,19 @@ window.PUBLICATIONS = [
     venue: "Proceedings of the 11th Domestic Conference of Society for Serviceology",
     date: "2023-03",
     refereed: true,
+    abstract: [],
+    links: {},
+  },
+
+  /* --- Conference Abstracts --- */
+  {
+    id: "sfn-2026",
+    category: "abstract",
+    title: "Within-concert reproducibility of respiratory dynamics in a professional string quartet",
+    authors: ["Hattori, Y.", "Nishizono, R.", "Honda, K.", "Komazaki, K.", "Sato, G.", "Miwa, H.", "Nakayama, T.", "Hasegawa, H.", "Fujii, S.", "Shiramatsu, T. I.", "Kondo, K.", "Saijo, N.", "Kunimatsu, J."],
+    venue: "Neuroscience 2026, Society for Neuroscience (SfN) Annual Meeting, Washington, D.C., USA",
+    date: "2026-11",
+    status: "Presenter: Y. Hattori",
     abstract: [],
     links: {},
   },
