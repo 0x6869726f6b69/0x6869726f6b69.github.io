@@ -31,90 +31,111 @@ window.SITE = {
 };
 
 /* ---------- About me（トップページ） ---------- */
+// paragraphs が英語版（標準）、paragraphsJa が日本語版（JP ボタンで表示）
 window.ABOUT = {
   paragraphs: [
     "I am a first-year PhD student in Policy and Planning Sciences at the University of Tsukuba, advised by [Prof. Yukihiko Okada](https://scholar.google.com/citations?user=yXLs6SAAAAAJ). Before starting my PhD, I received my M.Eng. in Service Engineering from the University of Tsukuba under the supervision of Prof. Yukihiko Okada. I also received my B.Sc. in Mathematics from the University of Tsukuba, where I was advised by [Prof. Kazuyoshi Yata](https://scholar.google.com/citations?hl=ja&user=yi5nkqgAAAAJ).",
     "My research interests lie in high-dimensional statistics, tensor data analysis, tensor networks, statistical machine learning, and optimization. I am currently working on theoretical and methodological problems involving low-rank tensor estimation, time-varying tensor structures, and efficient computation for large-scale structured data. More broadly, I am interested in understanding how multidimensional structures can be exploited to improve statistical estimation, representation, and computation, with applications to biomedical, physiological, service, and educational data.",
   ],
+  paragraphsJa: [
+    "筑波大学大学院 システム情報工学研究群 社会工学学位プログラムの博士後期課程1年に在籍し、[岡田幸彦 教授](https://scholar.google.com/citations?user=yXLs6SAAAAAJ)の指導のもとで研究を行っています。博士後期課程に進む前は、同大学院 サービス工学学位プログラムで岡田幸彦 教授の指導を受け、修士（サービス工学）を取得しました。また、筑波大学 理工学群 数学類では[矢田和善 教授](https://scholar.google.com/citations?hl=ja&user=yi5nkqgAAAAJ)の指導のもとで学び、学士（理学）を取得しました。",
+    "主な研究関心は、高次元統計、テンソルデータ解析、テンソルネットワーク、統計的機械学習、最適化です。現在は、低ランクテンソル推定、時間とともに変化するテンソル構造、大規模な構造化データのための効率的な計算といった課題に、理論と方法論の両面から取り組んでいます。より広くは、多次元データの構造をどう活かせば統計的な推定・表現・計算をより良くできるのかに関心があり、医療・生理データやサービス・教育データへの応用も進めています。",
+  ],
 };
 
 /* ---------- News（新しい順に自動で並び、5件ずつ流れて表示されます。同じ月は書いた順） ---------- */
+// text が英語版（標準）、textJa が日本語版（JP ボタンで表示。無ければ英語版を表示）
 // 文中のリンクは [表示する文字](https://...) や [表示する文字](talk.html?id=...) と書きます
 // url を入れると、その行全体がリンクになります
 window.NEWS = [
   {
     date: "2026-12",
     text: "My paper “[Spectral Quantized Tensorization: One Compressed Log-Spectrum for All Powers of Covariance and Precision Operators](https://arxiv.org/abs/2612.01758)” is now on arXiv!",
+    textJa: "論文「[Spectral Quantized Tensorization: One Compressed Log-Spectrum for All Powers of Covariance and Precision Operators](https://arxiv.org/abs/2612.01758)」を arXiv で公開しました！",
     url: "",
   },
   {
     date: "2026-12",
     text: "“STeLLAR: Learning a Circuit Eigenbasis from Matrix–Vector Products to Serve All Matrix Powers with One Compressed Log-Spectrum” has been submitted to arXiv!",
+    textJa: "論文「STeLLAR: Learning a Circuit Eigenbasis from Matrix–Vector Products to Serve All Matrix Powers with One Compressed Log-Spectrum」を arXiv に投稿しました！",
     url: "",
   },
   {
     date: "2026-12",
     text: "My paper “[How Vector, Matrix, and Tensor Representations Shape Reconstruction Error](https://arxiv.org/abs/2607.24009)” has been submitted to IEEE Signal Processing Letters!",
+    textJa: "論文「[How Vector, Matrix, and Tensor Representations Shape Reconstruction Error](https://arxiv.org/abs/2607.24009)」を IEEE Signal Processing Letters に投稿しました！",
     url: "",
   },
   {
     date: "2026-11",
     text: "Our co-authored paper “[Shared Performance Evaluations Over Time in Live Concerts: Professional and Amateur String Quartet](publication.html?id=icmpc-wscom-2027)” has been submitted to ICMPC-WSCOM 2027!",
+    textJa: "共著論文「[Shared Performance Evaluations Over Time in Live Concerts: Professional and Amateur String Quartet](publication.html?id=icmpc-wscom-2027)」を ICMPC-WSCOM 2027 に投稿しました！",
     url: "",
   },
   {
     date: "2026-11",
     text: "My paper “[Bootstrap p-values without Monte Carlo error for light-tailed data via tilted tensor trains](https://arxiv.org/abs/2611.39693)” has been submitted to ESANN 2027!",
+    textJa: "論文「[Bootstrap p-values without Monte Carlo error for light-tailed data via tilted tensor trains](https://arxiv.org/abs/2611.39693)」を ESANN 2027 に投稿しました！",
     url: "",
   },
   {
     date: "2026-11",
     text: "Our paper “[PERSTAT: Training-Free Statistical Denoising for Vehicle Cameras with the Smallest Worst-Case Gap across Noise Types](https://arxiv.org/abs/2611.35713)” has been submitted to CVPR 2027!",
+    textJa: "論文「[PERSTAT: Training-Free Statistical Denoising for Vehicle Cameras with the Smallest Worst-Case Gap across Noise Types](https://arxiv.org/abs/2611.35713)」を CVPR 2027 に投稿しました！",
     url: "",
   },
   {
     date: "2026-11",
     text: "Our paper “[Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents](https://openreview.net/forum?id=sNpLzYv2UY)” has been submitted to the AAAI-27 Workshop on Social Simulation with LLMs (Social Sim'27)!",
+    textJa: "論文「[Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents](https://openreview.net/forum?id=sNpLzYv2UY)」を AAAI-27 Workshop on Social Simulation with LLMs（Social Sim'27）に投稿しました！",
     url: "",
   },
   {
     date: "2026-11",
     text: "My technical note “[Error Bounds and Consistency for Periodicity-Aware Convex Estimation of Tensor Time Series with Mode-Wise Time-Varying Subspaces](https://zenodo.org/records/23935673)” is now available on Zenodo!",
+    textJa: "テクニカルノート「[Error Bounds and Consistency for Periodicity-Aware Convex Estimation of Tensor Time Series with Mode-Wise Time-Varying Subspaces](https://zenodo.org/records/23935673)」を Zenodo で公開しました！",
     url: "",
   },
   {
     date: "2026-11",
     text: "Gave an oral presentation, “[Periodic Tensor Subspace Analysis for Quantifying Beat-to-Beat Structural Changes](talk.html?id=samit-2026),” at SAMIT 2026.",
+    textJa: "SAMIT 2026 で「[心拍間の構造変化の定量化に向けた周期的テンソル部分空間解析](talk.html?id=samit-2026)」の口頭発表を行いました。",
     url: "",
   },
   {
     date: "2026-10",
     text: "Our paper “[Lightweight Representation Learning for Low Tucker Rank Tensors](https://arxiv.org/abs/2611.01168)” has been submitted to ICLR 2027!",
+    textJa: "論文「[Lightweight Representation Learning for Low Tucker Rank Tensors](https://arxiv.org/abs/2611.01168)」を ICLR 2027 に投稿しました！",
     url: "",
   },
   {
     date: "2026-10",
     text: "Presented a poster, “[Low-Rank Structure Estimation for Time-Series Tensors with Periodic Structure](talk.html?id=ibis-2026),” at IBIS2026.",
+    textJa: "IBIS2026 で「[周期構造を考慮した時系列テンソルの低ランク構造推定](talk.html?id=ibis-2026)」のポスター発表を行いました。",
     url: "",
   },
   {
     date: "2026-10",
     text: "My paper “[How Vector, Matrix, and Tensor Representations Shape Reconstruction Error](https://arxiv.org/abs/2607.24009)” is now on arXiv!",
+    textJa: "論文「[How Vector, Matrix, and Tensor Representations Shape Reconstruction Error](https://arxiv.org/abs/2607.24009)」を arXiv で公開しました！",
     url: "",
   },
   {
     date: "2026-10",
     text: "I made [Claude Skills](https://github.com/0x6869726f6b69/claude-skills) for research workflows (paper review, review-and-revise loops, figure composition, and academic writing) and published them on GitHub. Feel free to use them :)",
+    textJa: "研究向けの [Claude Skills](https://github.com/0x6869726f6b69/claude-skills)（論文の査読、査読と改訂のループ、論文用の図の作成、英語論文の校正）を作って GitHub で公開しました。ぜひ使ってみてください :)",
     url: "",
   },
   {
     date: "2026-10",
     text: "My manuscript “[When do unfolding singular values determine the best Tucker approximation error?](https://zenodo.org/records/23588889)” is now available on Zenodo!",
+    textJa: "原稿「[When do unfolding singular values determine the best Tucker approximation error?](https://zenodo.org/records/23588889)」を Zenodo で公開しました！",
     url: "",
   },
   {
     date: "2026-10",
     text: "I have been selected as a Research Fellow (DC2, Informatics) of the Japan Society for the Promotion of Science (JSPS).",
+    textJa: "日本学術振興会 特別研究員（DC2・情報学）に採択されました。",
     url: "",
   },
 ];

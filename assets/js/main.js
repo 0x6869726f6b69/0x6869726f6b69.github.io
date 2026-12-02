@@ -28,6 +28,24 @@
   const main = document.getElementById("main");
   const params = new URLSearchParams(location.search);
 
+  /* ---------- language for About me / News (EN by default, JP on request) ---------- */
+  const LANGS = ["en", "ja"];
+  const UI = {
+    en: { about: "About me", news: "News", showAll: "Show all news", showFewer: "Show fewer" },
+    ja: { about: "自己紹介", news: "ニュース", showAll: "すべて表示", showFewer: "閉じる" },
+  };
+  let lang = (() => {
+    if (LANGS.includes(params.get("lang"))) return params.get("lang");
+    try {
+      const saved = localStorage.getItem("lang");
+      if (LANGS.includes(saved)) return saved;
+    } catch (e) { /* storage unavailable */ }
+    return "en";
+  })();
+  const ui = (key) => UI[lang][key];
+  let newsTimer = 0;
+  let newsResize = null;
+
   /* ---------- helpers ---------- */
   const esc = (s) =>
     String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -220,15 +238,38 @@
   /* ---------- pages ---------- */
   const pages = {
     about() {
-      setTitle("About me");
+      const ja = lang === "ja";
+      setTitle(ui("about"));
+      document.documentElement.lang = lang;
+      const paragraphs = ja && (ABOUT.paragraphsJa || []).length ? ABOUT.paragraphsJa : ABOUT.paragraphs;
       main.innerHTML = `
-      <article>
-        <h1 class="page__title">About me</h1>
+      <article lang="${lang}">
+        <div class="page__head">
+          <h1 class="page__title">${ui("about")}</h1>
+          <div class="lang-switch" role="group" aria-label="Language / 言語">
+            ${[["en", "EN"], ["ja", "JP"]]
+              .map(([k, label]) => `<button type="button" data-lang="${k}" lang="${k}" aria-pressed="${lang === k}">${label}</button>`)
+              .join("")}
+          </div>
+        </div>
         <div class="page__content">
-          ${paras(ABOUT.paragraphs)}
-          ${NEWS.length ? `<h1 id="news">News</h1>${newsRoll()}` : ""}
+          ${paras(paragraphs)}
+          ${NEWS.length ? `<h1 id="news">${ui("news")}</h1>${newsRoll()}` : ""}
         </div>
       </article>`;
+      main.querySelectorAll(".lang-switch button").forEach((b) =>
+        b.addEventListener("click", () => {
+          if (b.dataset.lang === lang) return;
+          lang = b.dataset.lang;
+          try { localStorage.setItem("lang", lang); } catch (e) { /* storage unavailable */ }
+          const url = new URL(location.href);
+          if (lang === "ja") url.searchParams.set("lang", "ja");
+          else url.searchParams.delete("lang");
+          history.replaceState(null, "", url);
+          pages.about();
+          main.querySelector(`.lang-switch [data-lang="${lang}"]`).focus();
+        })
+      );
       initNewsRoll(main.querySelector(".news-roll"));
     },
 
@@ -425,25 +466,36 @@
   }
 
   function newsRoll() {
+    const ja = lang === "ja";
+    const date = (d) => {
+      if (!ja) return fmtMonth(d);
+      const [y, m] = parts(d);
+      return m ? `${y}年${m}月` : `${y}年`;
+    };
     return `
     <div class="news-roll">
       <div class="news-roll__viewport">
         <ul class="news-roll__list">
-          ${NEWS.map(
-            (n) => `
+          ${NEWS.map((n) => {
+            const text = (ja && n.textJa) || n.text;
+            return `
             <li class="news-roll__item">
-              <span class="news-roll__date">${fmtMonth(n.date)}</span>
-              <span class="news-roll__text">${n.url ? `<a href="${esc(n.url)}"${ext(n.url)}>${esc(n.text)}</a>` : rich(n.text)}</span>
-            </li>`
-          ).join("")}
+              <span class="news-roll__date">${date(n.date)}</span>
+              <span class="news-roll__text">${n.url ? `<a href="${esc(n.url)}"${ext(n.url)}>${esc(text)}</a>` : rich(text)}</span>
+            </li>`;
+          }).join("")}
         </ul>
       </div>
-      ${NEWS.length > 5 ? '<button class="news-roll__toggle" type="button" aria-expanded="false">Show all news</button>' : ""}
+      ${NEWS.length > 5 ? `<button class="news-roll__toggle" type="button" aria-expanded="false">${ui("showAll")}</button>` : ""}
     </div>`;
   }
 
   /* News roll: shows 5 items and scrolls up one every few seconds (pauses on hover/focus). */
   function initNewsRoll(root) {
+    // Re-rendering (e.g. switching EN/JP) replaces the list, so drop the previous timer and resize handler.
+    clearInterval(newsTimer);
+    if (newsResize) removeEventListener("resize", newsResize);
+    newsResize = null;
     if (!root) return;
     const VISIBLE = 5;
     const INTERVAL = 4500;
@@ -486,19 +538,20 @@
     root.addEventListener("mouseleave", () => (paused = false));
     root.addEventListener("focusin", () => (paused = true));
     root.addEventListener("focusout", () => (paused = false));
+    newsResize = fit;
     addEventListener("resize", fit);
 
     toggle.addEventListener("click", () => {
       expanded = !expanded;
       if (expanded) original.forEach((li) => list.appendChild(li));
       list.style.transform = "none";
-      toggle.textContent = expanded ? "Show fewer" : "Show all news";
+      toggle.textContent = expanded ? ui("showFewer") : ui("showAll");
       toggle.setAttribute("aria-expanded", String(expanded));
       fit();
     });
 
     fit();
-    setInterval(tick, INTERVAL);
+    newsTimer = setInterval(tick, INTERVAL);
   }
 
   function notFound() {
