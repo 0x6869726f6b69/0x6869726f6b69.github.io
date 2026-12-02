@@ -44,6 +44,16 @@ window.ABOUT = {
 window.NEWS = [
   {
     date: "2026-12",
+    text: "My paper “[Spectral Quantized Tensorization: One Compressed Log-Spectrum for All Powers of Covariance and Precision Operators](https://arxiv.org/abs/2612.01758)” is now on arXiv!",
+    url: "",
+  },
+  {
+    date: "2026-12",
+    text: "“STeLLAR: Learning a Circuit Eigenbasis from Matrix–Vector Products to Serve All Matrix Powers with One Compressed Log-Spectrum” has been submitted to arXiv!",
+    url: "",
+  },
+  {
+    date: "2026-12",
     text: "My paper “[How Vector, Matrix, and Tensor Representations Shape Reconstruction Error](https://arxiv.org/abs/2607.24009)” has been submitted to IEEE Signal Processing Letters!",
     url: "",
   },
@@ -212,6 +222,19 @@ window.PUBLICATIONS = [
 
   /* --- Preprints --- */
   // status を入れると "(Submitted to ...)" のように表示します
+  {
+    id: "arxiv-2612-01758",
+    category: "preprint",
+    title: "Spectral Quantized Tensorization: One Compressed Log-Spectrum for All Powers of Covariance and Precision Operators",
+    authors: ["Hasegawa, H."],
+    venue: "arXiv preprint arXiv:2612.01758",
+    date: "2026-12-01",
+    abstract: [
+      "High-dimensional EEG, sensor-array and spatio-temporal signal processing applies several matrix functions of one structured covariance or precision operator A, such as whitening, sampling and Wiener filters. Tensor-train (TT) formats compress A, but a low TT rank does not carry over to its powers A^β. The usual TT approximation of each power A^β itself needs a representation per exponent, tolerance and criterion. We therefore propose Spectral Quantized Tensorization (Spectral QT), which keeps a structured eigenbasis V as it is and holds only the log-eigenvalues (log-spectrum) log λ as one quantized TT (QTT) g. All real powers A^β ≈ V diag(e^(βg)) V^(-1) share the QTT ranks of g and one error guarantee. Spectral QT thus changes the unit of representation from one operator to the matrix-function family at O(dR²) numbers (N = 2^d, QTT rank R). One log-spectral error γ = ‖log λ − g‖_∞ bounds the relative per-signal error of every power by κ₂(V)(e^(|β|γ) − 1). For orthogonal V, the representation is positive definite, and γ also bounds whitening, likelihood, sampling and Wiener errors. A certified TT-SVD computes g.",
+      "On grids, one QTT served up to 100 powers within this bound at constant storage. On 64-channel EEG, it stored 2.6-9 times fewer parameters than dense spectra in the same eigenbasis and, decompressed, was as fast. Per-operator TT matrices were 70 times slower and 2.2×10^3 times larger, 250 times from dense Kronecker factors. On a 2^22-point sea-surface-temperature field, one QTT served likelihood, Wiener filtering, kriging and sampling with the lowest kriging error of all models and 534 times fewer numbers than the raw estimate.",
+    ],
+    links: { arxiv: "https://arxiv.org/abs/2612.01758" },
+  },
   {
     id: "socialsim-2027",
     category: "preprint",
