@@ -50,6 +50,12 @@ window.ABOUT = {
 window.NEWS = [
   {
     date: "2026-12",
+    text: "Presented “[Theory and Methods for Tensor-Based Big Data Analysis for Value Co-Creation Analysis Using Physiological Data](talk.html?id=tsukuba-spring-boost-2026)” at the 2026 University of Tsukuba Research Presentations by Doctoral Students Awarded SPRING / BOOST.",
+    textJa: "筑波大学 博士後期課程学生支援プロジェクト研究発表会（SPRING / BOOST）で「[生体情報を活用した価値共創解析のためのテンソルに基づく大規模データ解析の理論と方法](talk.html?id=tsukuba-spring-boost-2026)」について発表しました。",
+    url: "",
+  },
+  {
+    date: "2026-12",
     text: "My paper “[Spectral Quantized Tensorization: One Compressed Log-Spectrum for All Powers of Covariance and Precision Operators](https://arxiv.org/abs/2612.01758)” is now on arXiv!",
     textJa: "論文「[Spectral Quantized Tensorization: One Compressed Log-Spectrum for All Powers of Covariance and Precision Operators](https://arxiv.org/abs/2612.01758)」を arXiv で公開しました！",
     url: "",
@@ -419,6 +425,17 @@ window.PUBLICATIONS = [
 // type: "Oral presentation" / "Poster presentation" / "Talk" など。award を入れると 🏆 付きで受賞として表示
 // （Publications の各論文にも award: "Best Paper Award" のように書けば同じく表示されます）
 window.TALKS = [
+  {
+    id: "tsukuba-spring-boost-2026",
+    title: "Theory and Methods for Tensor-Based Big Data Analysis for Value Co-Creation Analysis Using Physiological Data",
+    titleJa: "生体情報を活用した価値共創解析のためのテンソルに基づく大規模データ解析の理論と方法",
+    type: "Presentation",
+    authors: ["Hasegawa, H."],
+    venue: "2026 University of Tsukuba Research Presentations by Doctoral Students Awarded SPRING / BOOST",
+    location: "University of Tsukuba, Tsukuba, Japan",
+    date: "2026-12-03",
+    links: {},
+  },
   {
     id: "sfn-2026",
     title: "Within-concert reproducibility of respiratory dynamics in a professional string quartet",
