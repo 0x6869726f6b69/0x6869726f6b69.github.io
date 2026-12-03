@@ -56,8 +56,8 @@ window.NEWS = [
   },
   {
     date: "2026-12",
-    text: "“STeLLAR: Learning a Circuit Eigenbasis from Matrix–Vector Products to Serve All Matrix Powers with One Compressed Log-Spectrum” has been submitted to arXiv!",
-    textJa: "論文「STeLLAR: Learning a Circuit Eigenbasis from Matrix–Vector Products to Serve All Matrix Powers with One Compressed Log-Spectrum」を arXiv に投稿しました！",
+    text: "My paper “[STeLLAR: Learning a Circuit Eigenbasis from Matrix-Vector Products to Serve All Matrix Powers with One Compressed Log-Spectrum](https://arxiv.org/abs/2612.04000)” is now on arXiv!",
+    textJa: "論文「[STeLLAR: Learning a Circuit Eigenbasis from Matrix-Vector Products to Serve All Matrix Powers with One Compressed Log-Spectrum](https://arxiv.org/abs/2612.04000)」を arXiv で公開しました！",
     url: "",
   },
   {
@@ -249,6 +249,19 @@ window.PUBLICATIONS = [
 
   /* --- Preprints --- */
   // status を入れると "(Submitted to ...)" のように表示します
+  {
+    id: "arxiv-2612-04000",
+    category: "preprint",
+    title: "STeLLAR: Learning a Circuit Eigenbasis from Matrix-Vector Products to Serve All Matrix Powers with One Compressed Log-Spectrum",
+    authors: ["Hasegawa, H."],
+    venue: "arXiv preprint arXiv:2612.04000",
+    date: "2026-12-02",
+    abstract: [
+      "Whitening, sampling, precision and fractional filters apply several powers A^β of one operator A. A companion paper (Spectral QT) showed that, for a known structured eigenbasis of A, one quantized tensor train (QTT) of the log-eigenvalues serves all these powers with one error bound. Often, however, A is given only by matrix-vector products, so its eigenbasis is unknown and Krylov methods pay products for every vector. In this paper, we propose STeLLAR, which learns the eigenbasis from products alone and thereby serves all real powers of A with one certified representation. STeLLAR writes the eigenbasis as a positive diagonal similarity D, a fast transform T from a dictionary and a shallow circuit C of 4×4 orthogonal gates, and it stores the log-spectrum as one QTT g. All real powers DTC diag(e^(βg)) Cᵀ Tᵀ D^(-1) therefore keep these factors and the QTT ranks of g. With exact eigenvectors, their per-signal errors obey the companion bound κ₂(D)(e^(|β|γ) − 1) for the log-spectral error γ. An independent sketch certifies each construction, and we prove that the application is mixed stable.",
+      "Every nonzero power of a generic depth-L circuit matrix has tensor-train matrix ranks 4^L (companion paper), whereas STeLLAR needs only O(Ld) parameters (N = 2^d). From products alone, STeLLAR detected the transform and the similarity of convection-diffusion and circulant operators up to N = 65536 and the transform of an interface Schur complement, with relative errors of at most 1.1×10^-12. On four planted circuit matrices with costly products, one STeLLAR representation applied fourteen matrix functions with errors below 4×10^-13 and with 3.7-8.6 times fewer flops per vector than a shared Lanczos basis.",
+    ],
+    links: { arxiv: "https://arxiv.org/abs/2612.04000" },
+  },
   {
     id: "arxiv-2612-01758",
     category: "preprint",
