@@ -50,8 +50,8 @@ window.ABOUT = {
 window.NEWS = [
   {
     date: "2026-12",
-    text: "My paper “BiTT-Linear: Compact Long-Term Forecasting without Prior Period Knowledge via Quantized Tensor Trains over Binary Time Indices” has been submitted to PAKDD 2027!",
-    textJa: "論文「BiTT-Linear: Compact Long-Term Forecasting without Prior Period Knowledge via Quantized Tensor Trains over Binary Time Indices」を PAKDD 2027 に投稿しました！",
+    text: "My paper “[BiTT-Linear: Compact Long-Term Forecasting without Prior Period Knowledge via Quantized Tensor Trains over Binary Time Indices](publication.html?id=pakdd-2027-bitt-linear)” has been submitted to PAKDD 2027!",
+    textJa: "論文「[BiTT-Linear: Compact Long-Term Forecasting without Prior Period Knowledge via Quantized Tensor Trains over Binary Time Indices](publication.html?id=pakdd-2027-bitt-linear)」を PAKDD 2027 に投稿しました！",
     url: "",
   },
   {
@@ -261,6 +261,17 @@ window.PUBLICATIONS = [
 
   /* --- Preprints --- */
   // status を入れると "(Submitted to ...)" のように表示します
+  {
+    id: "pakdd-2027-bitt-linear",
+    category: "preprint",
+    title: "BiTT-Linear: Compact Long-Term Forecasting without Prior Period Knowledge via Quantized Tensor Trains over Binary Time Indices",
+    authors: ["Hasegawa, H."],
+    venue: "Manuscript",
+    date: "2026-12",
+    status: "Submitted to PAKDD 2027",
+    abstract: [],
+    links: {},   // arXiv に載ったら { arxiv: "https://arxiv.org/abs/..." } を入れ、venue も arXiv の番号に変更
+  },
   {
     id: "arxiv-2612-04000",
     category: "preprint",
