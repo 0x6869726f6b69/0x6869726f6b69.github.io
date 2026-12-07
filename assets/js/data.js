@@ -50,6 +50,12 @@ window.ABOUT = {
 window.NEWS = [
   {
     date: "2026-12",
+    text: "My paper “BiTT-Linear: Compact Long-Term Forecasting without Prior Period Knowledge via Quantized Tensor Trains over Binary Time Indices” has been submitted to PAKDD 2027!",
+    textJa: "論文「BiTT-Linear: Compact Long-Term Forecasting without Prior Period Knowledge via Quantized Tensor Trains over Binary Time Indices」を PAKDD 2027 に投稿しました！",
+    url: "",
+  },
+  {
+    date: "2026-12",
     text: "Presented “[Theory and Methods for Tensor-Based Big Data Analysis for Value Co-Creation Analysis Using Physiological Data](talk.html?id=tsukuba-spring-boost-2026)” at the 2026 University of Tsukuba Research Presentations by Doctoral Students Awarded SPRING / BOOST.",
     textJa: "筑波大学 博士後期課程学生支援プロジェクト研究発表会（SPRING / BOOST）で「[生体情報を活用した価値共創解析のためのテンソルに基づく大規模データ解析の理論と方法](talk.html?id=tsukuba-spring-boost-2026)」について発表しました。",
     url: "",
