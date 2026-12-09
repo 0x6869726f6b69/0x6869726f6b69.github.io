@@ -191,6 +191,18 @@ window.PUBLICATIONS = [
 
   /* --- Conference Papers --- */
   {
+    id: "socialsim-2027",
+    category: "conference",
+    title: "Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents",
+    authors: ["Kiyota, A.", "Hasegawa, H.", "Okada, Y.", "Takahashi, H."],
+    venue: "Proceedings of the AAAI-27 Workshop on Social Simulation with LLMs (Social Sim'27)",
+    date: "2027",
+    status: "To appear",
+    refereed: true,
+    abstract: [],
+    links: { openreview: "https://openreview.net/forum?id=sNpLzYv2UY" },
+  },
+  {
     id: "sfs14-physiological-synchrony",
     category: "conference",
     title: "Physiological Synchrony Between Performers and Audiences in String Quartet Performances and Its Association with Subjective Experience",
@@ -303,17 +315,6 @@ window.PUBLICATIONS = [
       "On grids, one QTT served up to 100 powers within this bound at constant storage. On 64-channel EEG, it stored 2.6-9 times fewer parameters than dense spectra in the same eigenbasis and, decompressed, was as fast. Per-operator TT matrices were 70 times slower and 2.2×10^3 times larger, 250 times from dense Kronecker factors. On a 2^22-point sea-surface-temperature field, one QTT served likelihood, Wiener filtering, kriging and sampling with the lowest kriging error of all models and 534 times fewer numbers than the raw estimate.",
     ],
     links: { arxiv: "https://arxiv.org/abs/2612.01758" },
-  },
-  {
-    id: "socialsim-2027",
-    category: "preprint",
-    title: "Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents",
-    authors: ["Kiyota, A.", "Hasegawa, H.", "Okada, Y.", "Takahashi, H."],
-    venue: "OpenReview",
-    date: "2026-11",
-    status: "Accepted to the AAAI-27 Workshop on Social Simulation with LLMs (Social Sim'27)",
-    abstract: [],
-    links: { openreview: "https://openreview.net/forum?id=sNpLzYv2UY" },
   },
   {
     id: "icmpc-wscom-2027",
