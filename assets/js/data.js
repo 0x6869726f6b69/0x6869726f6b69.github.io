@@ -50,6 +50,12 @@ window.ABOUT = {
 window.NEWS = [
   {
     date: "2026-12",
+    text: "My paper “[TT-Shampoo: Tensor-Train Preconditioner Factors for a Memory-Light Shampoo on CPUs](https://doi.org/10.5281/zenodo.25016575)” is now available on Zenodo!",
+    textJa: "論文「[TT-Shampoo: Tensor-Train Preconditioner Factors for a Memory-Light Shampoo on CPUs](https://doi.org/10.5281/zenodo.25016575)」を Zenodo で公開しました！",
+    url: "",
+  },
+  {
+    date: "2026-12",
     text: "Our paper “[Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents](https://openreview.net/forum?id=sNpLzYv2UY)” has been accepted to the AAAI-27 Workshop on Social Simulation with LLMs (Social Sim'27)!",
     textJa: "論文「[Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents](https://openreview.net/forum?id=sNpLzYv2UY)」が AAAI-27 Workshop on Social Simulation with LLMs（Social Sim'27）に採択されました！",
     url: "",
@@ -279,6 +285,16 @@ window.PUBLICATIONS = [
 
   /* --- Preprints --- */
   // status を入れると "(Submitted to ...)" のように表示します
+  {
+    id: "zenodo-25016575",
+    category: "preprint",
+    title: "TT-Shampoo: Tensor-Train Preconditioner Factors for a Memory-Light Shampoo on CPUs",
+    authors: ["Hasegawa, H."],
+    venue: "Zenodo",
+    date: "2026-12-09",
+    abstract: [],
+    links: { doi: "https://doi.org/10.5281/zenodo.25016575" },
+  },
   {
     id: "pakdd-2027-bitt-linear",
     category: "preprint",
