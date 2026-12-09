@@ -50,6 +50,12 @@ window.ABOUT = {
 window.NEWS = [
   {
     date: "2026-12",
+    text: "Our paper “[Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents](https://openreview.net/forum?id=sNpLzYv2UY)” has been accepted to the AAAI-27 Workshop on Social Simulation with LLMs (Social Sim'27)!",
+    textJa: "論文「[Simulating Customer, Manager, and Staff Discussions over Service Plans with LLM Agents](https://openreview.net/forum?id=sNpLzYv2UY)」が AAAI-27 Workshop on Social Simulation with LLMs（Social Sim'27）に採択されました！",
+    url: "",
+  },
+  {
+    date: "2026-12",
     text: "My paper “[BiTT-Linear: Compact Long-Term Forecasting without Prior Period Knowledge via Quantized Tensor Trains over Binary Time Indices](publication.html?id=pakdd-2027-bitt-linear)” has been submitted to PAKDD 2027!",
     textJa: "論文「[BiTT-Linear: Compact Long-Term Forecasting without Prior Period Knowledge via Quantized Tensor Trains over Binary Time Indices](publication.html?id=pakdd-2027-bitt-linear)」を PAKDD 2027 に投稿しました！",
     url: "",
@@ -305,7 +311,7 @@ window.PUBLICATIONS = [
     authors: ["Kiyota, A.", "Hasegawa, H.", "Okada, Y.", "Takahashi, H."],
     venue: "OpenReview",
     date: "2026-11",
-    status: "Submitted to the AAAI-27 Workshop on Social Simulation with LLMs (Social Sim'27)",
+    status: "Accepted to the AAAI-27 Workshop on Social Simulation with LLMs (Social Sim'27)",
     abstract: [],
     links: { openreview: "https://openreview.net/forum?id=sNpLzYv2UY" },
   },
