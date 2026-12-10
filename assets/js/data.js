@@ -35,11 +35,15 @@ window.SITE = {
 window.ABOUT = {
   paragraphs: [
     "I am a first-year PhD student in Policy and Planning Sciences at the University of Tsukuba, advised by [Prof. Yukihiko Okada](https://scholar.google.com/citations?user=yXLs6SAAAAAJ). Before starting my PhD, I received my [M.Eng. in Service Engineering](https://www.sk.tsukuba.ac.jp/PPS/en/se/) from the University of Tsukuba under the supervision of Prof. Yukihiko Okada. I also received my [B.Sc. in Mathematics](https://sse.tsukuba.ac.jp/en/introduction/math/) from the University of Tsukuba, where I was advised by [Prof. Kazuyoshi Yata](https://scholar.google.com/citations?hl=ja&user=yi5nkqgAAAAJ).",
-    "My research interests lie in high-dimensional statistics, tensor data analysis, tensor networks, statistical machine learning, and optimization. I am currently working on theoretical and methodological problems involving low-rank tensor estimation, time-varying tensor structures, and efficient computation for large-scale structured data. More broadly, I am interested in understanding how multidimensional structures can be exploited to improve statistical estimation, representation, and computation, with applications to biomedical, physiological, service, and educational data.",
+    "My research interests lie at the intersection of tensor networks, high-dimensional statistics, statistical machine learning, and optimization. My overarching goal is to make large-scale data analysis and machine learning accessible to everyone, regardless of their computational resources.",
+    "To this end, I develop mathematically grounded methods and computationally efficient algorithms that exploit the underlying multidimensional structures of data and models. My current research focuses on low-rank tensor estimation, compressed representations, memory-efficient optimization, and large-model compression, with the aim of enabling large-scale computation on ordinary hardware without compromising accuracy.",
+    "I am particularly interested in bridging mathematical theory and real-world applications through interdisciplinary collaboration, spanning biomedical and physiological data, neuroscience, service science, and education.",
   ],
   paragraphsJa: [
     "筑波大学大学院 システム情報工学研究群 社会工学学位プログラムの博士後期課程1年に在籍し、[岡田幸彦 教授](https://scholar.google.com/citations?user=yXLs6SAAAAAJ)の指導のもとで研究を行っています。博士後期課程に進む前は、同大学院 サービス工学学位プログラムで岡田幸彦 教授の指導を受け、[修士（サービス工学）](https://www.sk.tsukuba.ac.jp/PPS/se/)を取得しました。また、筑波大学 理工学群 数学類では[矢田和善 教授](https://scholar.google.com/citations?hl=ja&user=yi5nkqgAAAAJ)の指導のもとで学び、[学士（理学）](https://sse.tsukuba.ac.jp/introduction/math/)を取得しました。",
-    "主な研究関心は、高次元統計、テンソルデータ解析、テンソルネットワーク、統計的機械学習、最適化です。現在は、低ランクテンソル推定、時間とともに変化するテンソル構造、大規模な構造化データのための効率的な計算といった課題に、理論と方法論の両面から取り組んでいます。より広くは、多次元データの構造をどう活かせば統計的な推定・表現・計算をより良くできるのかに関心があり、医療・生理データやサービス・教育データへの応用も進めています。",
+    "主な研究関心は、テンソルネットワーク、高次元統計、統計的機械学習、最適化が交わる領域にあります。研究全体を通じた目標は、手元の計算資源にかかわらず、誰もが大規模なデータ解析や機械学習を行えるようにすることです。",
+    "そのために、データやモデルが持つ多次元の構造を活かし、数学的な裏付けのある手法と計算効率の高いアルゴリズムを開発しています。現在は、低ランクテンソル推定、圧縮表現、省メモリな最適化、大規模モデルの圧縮に取り組んでおり、精度を損なわずに一般的な計算機で大規模な計算を行えるようにすることを目指しています。",
+    "特に、医療・生理データ、神経科学、サービス科学、教育にわたる学際的な共同研究を通じて、数理的な理論と実社会での応用をつなぐことに関心があります。",
   ],
 };
 
