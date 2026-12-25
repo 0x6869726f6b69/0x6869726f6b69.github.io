@@ -66,6 +66,12 @@ window.NEWS = [
   },
   {
     date: "2026-12",
+    text: "Our paper “A Conversation Representation Learning Method Using Higher-Order Tensors to Reveal Consensus Building among Interlocutors” has been submitted to the Domestic Conference of the Society for Serviceology!",
+    textJa: "論文「対話者間の合意形成を明らかにする高階テンソルを用いた会話の表現学習法の提案」をサービス学会国内大会に投稿しました！",
+    url: "",
+  },
+  {
+    date: "2026-12",
     text: "My paper “[TT-Shampoo: Tensor-Train Preconditioner Factors for a Memory-Light Shampoo on CPUs](https://doi.org/10.5281/zenodo.25016575)” is now available on Zenodo!",
     textJa: "論文「[TT-Shampoo: Tensor-Train Preconditioner Factors for a Memory-Light Shampoo on CPUs](https://doi.org/10.5281/zenodo.25016575)」を Zenodo で公開しました！",
     url: "",
