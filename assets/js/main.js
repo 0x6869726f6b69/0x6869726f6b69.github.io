@@ -401,6 +401,7 @@
           e.note ? `<br><span class="small">${rich(e.note)}</span>` : ""
         }</li>`
       );
+      const grantItem = (f) => `<li><strong>${esc(f.period)}</strong>: ${esc(f.name)}, ${esc(f.org)}</li>`;
       const experience = (CV.experience || [])
         .filter((g) => (g.items || []).length)
         .map(
@@ -433,10 +434,8 @@
         <div class="page__content">
           ${CV.pdf ? `<p><a href="${esc(CV.pdf)}"${ext(CV.pdf)}>Download CV (PDF)</a></p>` : ""}
           ${section("Education", education)}
-          ${section(
-            "Fellowships",
-            (CV.fellowships || []).map((f) => `<li><strong>${esc(f.period)}</strong>: ${esc(f.name)}, ${esc(f.org)}</li>`)
-          )}
+          ${section("Fellowships", (CV.fellowships || []).map(grantItem))}
+          ${section("Research Funding", (CV.funding || []).map(grantItem))}
           ${experience ? `<h1>Work experience</h1>${experience}` : ""}
           ${section("Skills", (CV.skills || []).map((s) => `<li><strong>${esc(s.label)}:</strong> ${esc(s.items)}</li>`))}
           ${pubs ? `<h1>Publications</h1>${pubs}` : ""}

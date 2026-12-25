@@ -856,13 +856,26 @@ window.CV = {
       org: "Japan Society for the Promotion of Science (JSPS)",
     },
     {
+      period: "Apr. 2026 – Present",
+      name: "JST SPRING Fellow",
+      org: "University of Tsukuba",
+    },
+  ],
+  // Research Funding: 新しい順に書きます
+  funding: [
+    {
       period: "FY2026",
-      name: "Research Funding for MDA Advanced Project Research",
+      name: "MDA Advanced Project Research",
       org: "Data Science Expert Program (DSEP), University of Tsukuba",
     },
     {
-      period: "Apr. 2026 – Present",
-      name: "JST SPRING Fellow",
+      period: "Jun. 2022 – Feb. 2023",
+      name: "Advancing Researcher Experience (ARE) Program",
+      org: "University of Tsukuba",
+    },
+    {
+      period: "Jun. 2021 – Feb. 2022",
+      name: "Advancing Researcher Experience (ARE) Program",
       org: "University of Tsukuba",
     },
   ],
