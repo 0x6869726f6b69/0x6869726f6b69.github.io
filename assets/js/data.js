@@ -54,6 +54,18 @@ window.ABOUT = {
 window.NEWS = [
   {
     date: "2026-12",
+    text: "My paper “[Tensor-train structure lowers the signal strength sufficient for rank selection under Gaussian noise](publication.html?id=spl-2026-tt-rank-selection)” has been submitted to Statistics & Probability Letters!",
+    textJa: "論文「[Tensor-train structure lowers the signal strength sufficient for rank selection under Gaussian noise](publication.html?id=spl-2026-tt-rank-selection)」を Statistics & Probability Letters に投稿しました！",
+    url: "",
+  },
+  {
+    date: "2026-12",
+    text: "My paper “[Dry-Shampoo: monotone Kronecker factors for a memory-efficient Shampoo](publication.html?id=jcam-2026-dry-shampoo)” has been submitted to the Journal of Computational and Applied Mathematics!",
+    textJa: "論文「[Dry-Shampoo: monotone Kronecker factors for a memory-efficient Shampoo](publication.html?id=jcam-2026-dry-shampoo)」を Journal of Computational and Applied Mathematics に投稿しました！",
+    url: "",
+  },
+  {
+    date: "2026-12",
     text: "My paper “[TT-Shampoo: Tensor-Train Preconditioner Factors for a Memory-Light Shampoo on CPUs](https://doi.org/10.5281/zenodo.25016575)” is now available on Zenodo!",
     textJa: "論文「[TT-Shampoo: Tensor-Train Preconditioner Factors for a Memory-Light Shampoo on CPUs](https://doi.org/10.5281/zenodo.25016575)」を Zenodo で公開しました！",
     url: "",
@@ -289,6 +301,42 @@ window.PUBLICATIONS = [
 
   /* --- Preprints --- */
   // status を入れると "(Submitted to ...)" のように表示します
+  // sortDate は並び順だけに使い、画面には出ません（同じ sortDate なら書いた順）
+  {
+    id: "spl-2026-tt-rank-selection",
+    category: "preprint",
+    title: "Tensor-train structure lowers the signal strength sufficient for rank selection under Gaussian noise",
+    authors: ["Hasegawa, H."],
+    venue: "Manuscript",
+    date: "2026-12",
+    sortDate: "2026-12-25",
+    status: "Submitted to Statistics & Probability Letters",
+    abstract: [],
+    links: {},
+  },
+  {
+    id: "jcam-2026-dry-shampoo",
+    category: "preprint",
+    title: "Dry-Shampoo: monotone Kronecker factors for a memory-efficient Shampoo",
+    authors: ["Hasegawa, H."],
+    venue: "Manuscript",
+    date: "2026-12",
+    sortDate: "2026-12-25",
+    status: "Submitted to Journal of Computational and Applied Mathematics",
+    abstract: [],
+    links: {},
+  },
+  {
+    id: "axistt-2026",
+    category: "preprint",
+    title: "AxisTT: Memory-Lean CKKS Inference on Commodity CPUs with Axis-Aligned Tensor-Train Layers",
+    authors: ["Hasegawa, H.", "Katano, H."],
+    venue: "Manuscript",
+    date: "2026-12",
+    sortDate: "2026-12-25",
+    abstract: [],
+    links: {},
+  },
   {
     id: "zenodo-25016575",
     category: "preprint",
@@ -364,7 +412,7 @@ window.PUBLICATIONS = [
     id: "arxiv-2611-35713",
     category: "preprint",
     title: "PERSTAT: Training-Free Statistical Denoising for Vehicle Cameras with the Smallest Worst-Case Gap across Noise Types",
-    authors: ["Hasegawa, H.", "Katanox, H."],
+    authors: ["Hasegawa, H.", "Katano, H."],
     venue: "arXiv preprint arXiv:2611.35713",
     date: "2026-11-26",
     status: "Submitted to CVPR 2027",
