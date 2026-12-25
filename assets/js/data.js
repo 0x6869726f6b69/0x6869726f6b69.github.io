@@ -947,7 +947,7 @@ window.CV = {
     },
   ],
   skills: [
-    { label: "Programming", items: "Python, R, Julia, MATLAB" },
+    { label: "Programming", items: "Python, R, Julia, MATLAB, Lean" },
     { label: "Tools", items: "Git, LaTeX, Jupyter" },
   ],
   awards: [
