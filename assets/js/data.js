@@ -828,6 +828,7 @@ window.CV = {
       degree: "Special Research Student",
       school: "Nagoya Institute of Technology",
       period: "Jan. 2027 – Nov. 2027 (expected)",
+      note: "Advisor: [Prof. Tatsuya Yokota](https://www.nitech.ac.jp/faculty/yokota-tatsuya.html)",
     },
     {
       degree: "Ph.D. in Policy and Planning Sciences",
