@@ -825,6 +825,11 @@ window.CV = {
   pdf: "",                           // PDF版CVのパス（例: "files/cv.pdf"）。空なら非表示
   education: [
     {
+      degree: "Special Research Student",
+      school: "Nagoya Institute of Technology",
+      period: "Jan. 2027 – Nov. 2027 (expected)",
+    },
+    {
       degree: "Ph.D. in Policy and Planning Sciences",
       school: "University of Tsukuba",
       period: "Apr. 2026 – Present",
@@ -849,6 +854,11 @@ window.CV = {
       period: "Selected Oct. 2026",
       name: "JSPS Research Fellow (DC2, Informatics)",
       org: "Japan Society for the Promotion of Science (JSPS)",
+    },
+    {
+      period: "FY2026",
+      name: "Research Funding for MDA Advanced Project Research",
+      org: "Data Science Expert Program (DSEP), University of Tsukuba",
     },
     {
       period: "Apr. 2026 – Present",
