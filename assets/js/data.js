@@ -982,7 +982,7 @@ window.CV = {
   // Professional Development: 新しい順に書きます
   development: [
     {
-      period: "Jan. 2027",
+      period: "Dec. 2026",
       name: "Multidisciplinary study: the value and benefits",
       org: "OpenLearn, The Open University (UK)",
     },
