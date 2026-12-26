@@ -979,5 +979,13 @@ window.CV = {
     { date: "2024-03", name: "Meikeikai Award", org: "University of Tsukuba" },
     { date: "2023-02", name: "Outstanding Performance Award", org: "Advancing Researcher Experience (ARE) Program, University of Tsukuba" },
   ],
+  // Professional Development: 新しい順に書きます
+  development: [
+    {
+      period: "Jan. 2027",
+      name: "Multidisciplinary study: the value and benefits",
+      org: "OpenLearn, The Open University (UK)",
+    },
+  ],
   service: [],
 };

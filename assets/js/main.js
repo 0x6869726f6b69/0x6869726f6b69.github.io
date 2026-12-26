@@ -451,6 +451,7 @@
               (a) => `<li><strong>${fmtShort(a.date)}</strong>: ${esc(a.name)}, ${esc(a.org)}</li>`
             )
           )}
+          ${section("Professional Development", (CV.development || []).map(grantItem))}
           ${section("Service and leadership", (CV.service || []).map((s) => `<li>${esc(s)}</li>`))}
         </div>
       </article>`;
